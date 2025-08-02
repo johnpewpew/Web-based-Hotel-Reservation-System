@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #fefefe;
+  color: #333;
+}
+
+.hotel-overview {
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.container {
+  max-width: 1080px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.heading {
+  text-align: center;
+  font-size: 36px;
+  color: #503C2C;
+  margin-bottom: 50px;
+}
+
+.features-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.feature-box {
+  flex: 1 1 30%;
+  background: #fafafa;
+  padding: 25px 20px;
+  border-left: 6px solid #b88c4c;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  min-width: 280px;
+}
+
+.feature-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.feature-title {
+  font-size: 22px;
+  color: #503C2C;
+  margin-bottom: 10px;
+}
+
+.feature-description {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .heading {
+    font-size: 28px;
+  }
+
+  .features-group {
+    flex-direction: column;
+  }
+
+  .feature-box {
+    flex: 1 1 100%;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading {
+    font-size: 24px;
+  }
+
+  .feature-title {
+    font-size: 20px;
+  }
+
+  .feature-description {
+    font-size: 15px;
+  }
+}
+
+
+

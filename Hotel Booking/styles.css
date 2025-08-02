@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'PT Sans', sans-serif;
+}
+
+body {
+  background-color: #f6f6f6;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #fff;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+}
+
+.nav-links a.active {
+  font-weight: bold;
+  color: #000;
+}
+
+.hero {
+  position: relative;
+  margin: 20px;
+  border-radius: 20px;
+  overflow: hidden;
+  height: auto;
+}
+
+.hero-img {
+  width: 100%;
+  aspect-ratio: 1339 / 469;
+  object-fit: cover;
+  display: block;
+  border-radius: 20px;
+}
+
+.booking-box {
+  position: relative;
+  top: -90px;
+  margin: 0 auto;
+  background: linear-gradient(to bottom right, #dbe1ea, #f8f9fa);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  padding: 50px;
+  gap: 25px;
+  width: clamp(280px, 90%, 2000px); /* Fluid width */
+  flex-wrap: wrap;
+  z-index: 10;
+  transition: all 0.3s ease-in-out; /* Smooth resize */
+  resize: both;         /* Enable manual resizing (optional) */
+  overflow: auto;       /* Prevent content clipping when resized */
+}
+
+
+.booking-item {
+  display: flex;
+  gap: 10px;
+  margin-left:10%;
+  flex: 1;
+  min-width: 150px;
+}
+
+.booking-item i {
+  font-size: 20px;
+  color: #333;
+}
+
+.label {
+  font-weight: bold;
+  color: #444;
+  font-size: 14px;
+  display: block;
+}
+
+.value {
+  font-size: 13px;
+  color: #777;
+  display: block;
+}
+
+.value {
+  font-size: 13px;
+  color: #777;
+}
+
+.divider {
+  width: 1px;
+  height: 40px;
+  background-color: #ccc;
+}
+
+.search-btn {
+  background-color: #0a0a0a;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .booking-box {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    bottom: -20px;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .search-btn {
+    align-self: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .booking-box {
+    bottom: 15px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

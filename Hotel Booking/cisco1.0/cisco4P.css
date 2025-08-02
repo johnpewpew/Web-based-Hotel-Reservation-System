@@ -1,0 +1,43 @@
+   
+        
+        .contact-container {
+            background-color: #081a30;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            margin-left:5%;
+            max-width: 1261px;
+        }
+        
+        .contact-item {
+            margin-bottom: 20px;
+        }
+        
+        .contact-label {
+            font-weight: bold;
+            color: #fefefe;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+        
+        .contact-info {
+            color: #555;
+            font-size: 16px;
+        }
+        
+        .contact-info a {
+            color: #fefefe;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .contact-info a:hover {
+            color: #004499;
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 600px) {
+            .contact-container {
+                padding: 20px;
+            }
+        }
